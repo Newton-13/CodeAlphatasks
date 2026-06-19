@@ -1,0 +1,26 @@
+# ============================================================
+# Titanic EDA Project - Requirements
+# Data Analytics Internship Submission
+# ============================================================
+
+# Core Data Science Libraries
+pandas==2.1.4
+numpy==1.26.2
+
+# Visualization Libraries
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Jupyter Notebook
+jupyter==1.0.0
+notebook==7.0.6
+ipykernel==6.27.1
+
+# Additional Utilities
+scikit-learn==1.3.2
+openpyxl==3.1.2
+requests==2.31.0
+Pillow==10.1.0
+
+# Optional: For enhanced visuals
+plotly==5.18.0
